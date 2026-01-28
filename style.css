@@ -1,0 +1,29 @@
+h1{
+    font-size: 36px;
+    color: #bd1313;
+}
+
+p{
+    font-size: 16px;
+    color: #4f148a;
+}
+a{
+    text-decoration: none;
+    color: #137abd;
+}
+a:hover{
+    text-decoration: underline;
+    color: #d75c10;
+}
+a:active{
+    color: #13bd6f;
+}
+.ppp{
+    line-height: 20px;
+    font-size: 20px;
+    color: #13bd9e;
+}
+.pm{
+    font-size: 18px;
+    color: #bd13a4;
+}
